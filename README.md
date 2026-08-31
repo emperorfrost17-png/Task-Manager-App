@@ -4,7 +4,7 @@
 
 A thoughtfully designed task management app built with React that helps you organize, prioritize, and track your daily work with clarity and ease.
 
-##(Preview)[https://emperorfrost17-png.github.io/Task-Manager-App/]
+## [Preview](https://emperorfrost17-png.github.io/Task-Manager-App/)
 
 ---
 
